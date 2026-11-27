@@ -1,0 +1,4 @@
+Texture BIGDOOR1, 128, 96
+{
+   Patch "patches/meme2.png", 0, 0
+}
